@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доступ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Хедер -->
+    <header>
+        <nav>
+            <h1>FileShare</h1>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="about.html">Про проект</a></li>
+                <li><a href="files.html">Файли</a></li>
+                <li><a href="users.html">Користувачі</a></li>
+                <li><a href="access.html">Доступ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основна частина -->
+    <main>
+        <section class="access">
+            <h2>Вхід до платформи</h2>
+            <form id="loginForm">
+                <label for="username">Ім'я користувача:</label>
+                <input type="text" id="username" placeholder="Введіть ім'я" required>
+
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" placeholder="Введіть пароль" required>
+
+                <button type="submit">Увійти</button>
+            </form>
+            <p>Щоб зареєструватися, просто введіть нове ім'я та пароль і натисніть "Увійти".</p>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer>
+        <p>© 2026 FileShare | Лабораторна робота №1</p>
+    </footer>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+
+        loginForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            // Для лабораторної роботи просто показуємо alert
+            alert(`Вхід успішний!\nКористувач: ${username}`);
+            
+            loginForm.reset();
+        });
+    </script>
+</body>
+</html>
